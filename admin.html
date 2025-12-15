@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="app-title">🛡️ Admin Panel</div>
+        <div class="profile-section">
+            <span>Administrator</span>
+            <div class="avatar">👨‍💻</div>
+            <button onclick="adminLogout()" class="logout-icon-btn" title="Logout">⏻</button>
+        </div>
+    </div>
+
+    <div class="admin-panel">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+            <p>Registered Players Database:</p>
+            <button onclick="clearDatabase()" style="background:#e74c3c; width:auto; font-size:12px; padding:5px 10px;">Clear All Data</button>
+        </div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Username</th>
+                    <th>Password</th>
+                    <th>Best Time</th>
+                    <th>Date Joined</th>
+                </tr>
+            </thead>
+            <tbody id="admin-table-body">
+                </tbody>
+        </table>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

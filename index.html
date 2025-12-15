@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puzzle Master - Leaderboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="landing-screen">
+        <div class="landing-content">
+            <h1 class="main-title">🧩 Puzzle Master</h1>
+            <p class="subtitle">Solve the puzzle. Beat the clock. Top the board.</p>
+            
+            <div class="leaderboard-card">
+                <h3>🏆 Live Leaderboard</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Player</th>
+                            <th>Best Time</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leaderboard-body">
+                        </tbody>
+                </table>
+            </div>
+
+            <button class="cta-btn" onclick="showLogin()">Play Now</button>
+        </div>
+    </div>
+
+    <div id="login-screen" class="hidden">
+        <div class="login-card">
+            <button class="close-btn" onclick="showLanding()">×</button>
+            <h2>Player Login</h2>
+            <p>Enter details to start tracking your score</p>
+            
+            <input type="text" id="username-input" placeholder="Username">
+            <input type="password" id="password-input" placeholder="Password">
+            
+            <button class="login-btn" onclick="handleLogin()">Start Game</button>
+            <div id="login-error"></div>
+        </div>
+    </div>
+
+    <div id="game-screen" class="hidden">
+        <div class="top-bar">
+            <div id="timer">00:00</div>
+            <div class="profile-section">
+                <span id="player-name-display">Player</span>
+                <div class="avatar">👤</div>
+                <button onclick="logout()" class="logout-icon-btn" title="Exit">⏻</button>
+            </div>
+        </div>
+
+        <h4 id="grid-info">3x3 Grid - Level 1</h4>
+        
+        <div id="game-container"></div>
+        <div id="message"></div>
+
+        <div class="controls">
+            <div class="btn-row">
+                <button id="shuffle-btn" onclick="shuffleBoard()">Restart Level</button>
+                <button id="skip-btn" onclick="skipLevel()">Skip Level >></button>
+            </div>
+            <button id="next-level-btn" onclick="nextLevel()">Next Level >></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
